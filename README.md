@@ -1,21 +1,35 @@
 # Hi, I'm Ahmed Maher 👋
 
-### Senior Flutter Developer
+### Senior Flutter Developer | Real-Time, Fleet & Logistics Apps
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7C7CFF?style=for-the-badge)](https://ahmed-maher-portfolio-ten.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/1ahmedmaher)
 [![GitHub followers](https://img.shields.io/github/followers/ahmedmaher15?style=for-the-badge)](https://github.com/ahmedmaher15)
 
-Senior Flutter Developer with **4+ years of professional experience** building scalable, production-ready applications for iOS and Android.
+Senior Flutter Developer with **5+ years of experience** building and shipping production iOS and Android apps. I've delivered **12+ apps end to end**, with a recent focus on real-time logistics: live order tracking, driver routing, trip scheduling and dispatch.
 
-I focus on:
-- Clean Architecture
-- High-performance Flutter applications
-- REST API integrations
-- Firebase
-- Real-time features
-- Scalable UI systems
-- App Store & Google Play releases
+📍 Egypt · Open to senior roles in Egypt, the GCC and Europe, on-site or remote.
+
+---
+
+## 🚀 Featured Work
+
+- **Takka ecosystem**: 3 connected apps (customer, delivery driver, restaurant) sharing one live order state. Built and published solo.
+- **TeamWork**: Arabic freelancer marketplace, live on the App Store and Google Play.
+- **Truck World**: fleet management with manager and employee apps for trip scheduling and driver assignment.
+- **Keep IC**: on-demand home services platform with customer, provider and serviceman apps.
+
+See the production apps and case studies in my [portfolio](https://ahmed-maher-portfolio-ten.vercel.app).
+
+---
+
+## 🎯 What I Focus On
+
+- Clean Architecture and maintainable, scalable code
+- Real-time features: live tracking, WebSockets, push notifications
+- REST API and Firebase / Supabase integration
+- Reusable design systems and Arabic/RTL localization
+- App Store and Google Play release management
 
 ---
 
@@ -27,55 +41,22 @@ I focus on:
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-`Bloc` `Cubit` `Provider` `GetX`  
-`Clean Architecture` `SOLID`  
-`REST API` `Dio` `Firebase Auth` `Firestore` `FCM`
+`Bloc` `Cubit` `Provider` `GetX` `MVVM`
+`Clean Architecture` `SOLID`
+`REST API` `Dio` `WebSockets` `Firebase Auth` `Firestore` `FCM` `Supabase`
 
 ---
 
 ## 💼 Experience
 
-### Senior Flutter Developer — MIST Labs
-**Feb 2025 — Present**
+### Senior Flutter Developer, MIST Labs
+**Feb 2025 to Present**
+Sole Flutter developer on two greenfield apps, including the TeamWork Arabic freelancer marketplace.
 
-### Senior Flutter Developer — Takka
-**Jan 2024 — Feb 2025**
+### Senior Flutter Developer, Takka
+**Jan 2024 to Feb 2025**
+Built and published 3 apps from scratch with real-time order tracking in sync across all three.
 
-### Flutter Developer — Const-Tech
-**2021 — 2024**
-
----
-
-## 🚀 Selected Projects
-
-- Takka
-- Takka Delivery
-- Takka Restaurant
-- Truck World
-- Carsy
-- OneShot
-- TeamWork Arabic Freelancers
-- Top1Market
-- Bnaa
-
----
-
-## 📊 GitHub Stats
-
-![Ahmed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ahmedmaher15&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedmaher15&layout=compact&theme=tokyonight)
-
----
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=ahmedmaher15&theme=tokyonight)
-
----
-
-## 🌐 Connect With Me
-
-- Portfolio: https://ahmed-maher-portfolio-ten.vercel.app
-- LinkedIn: https://linkedin.com/in/1ahmedmaher
-- Email: am2778209@gmail.com
+### Flutter Developer, Const-Tech
+**Oct 2021 to Jan 2024**
+Built 7 client apps from scratch across sports, marketplace, logistics and legal services.
